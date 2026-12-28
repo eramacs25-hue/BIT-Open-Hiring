@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Progress Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <p class="eyebrow">DOMAIN 2 · SOFTWARE DEVELOPMENT</p>
+      <h1>Student Progress Tracker</h1>
+      <p>Organise weekly learning tasks and monitor progress.</p>
+    </header>
+    <section class="panel">
+      <h2>Add a task</h2>
+      <form id="taskForm">
+        <label for="taskName">Task name</label>
+        <input id="taskName" maxlength="100" placeholder="e.g. Complete SQL practice" required>
+        <label for="taskArea">Learning area</label>
+        <select id="taskArea">
+          <option>Programming</option><option>AI</option><option>Cloud</option>
+          <option>Database</option><option>Other</option>
+        </select>
+        <button type="submit">Add task</button>
+      </form>
+    </section>
+    <section class="panel">
+      <div class="list-heading">
+        <h2>My tasks</h2><span id="count">0 tasks</span>
+      </div>
+      <ul id="taskList"></ul>
+      <p id="emptyState">No tasks yet. Add your first learning task above.</p>
+    </section>
+    <footer>Prototype · Data is saved only in this browser.</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

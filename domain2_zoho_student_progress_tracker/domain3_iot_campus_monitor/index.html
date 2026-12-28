@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IoT Campus Monitor Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <p class="eyebrow">DOMAIN 3 · EMERGING TECHNOLOGIES</p>
+    <h1>Smart Campus Monitor</h1>
+    <p class="intro">A simulated IoT dashboard showing sample environmental sensor readings.</p>
+    <section class="grid">
+      <article class="card">
+        <p>Temperature</p><strong id="temperature">--</strong><span>°C</span>
+      </article>
+      <article class="card">
+        <p>Humidity</p><strong id="humidity">--</strong><span>%</span>
+      </article>
+      <article class="card">
+        <p>Air quality index</p><strong id="air">--</strong><span> AQI</span>
+      </article>
+    </section>
+    <section class="panel">
+      <h2>Device status</h2>
+      <p><span class="dot"></span> Simulator running</p>
+      <button id="refresh">Generate sample reading</button>
+      <p id="updated" aria-live="polite">Waiting for first reading.</p>
+    </section>
+    <section class="panel">
+      <h2>Recent readings</h2>
+      <ol id="history"></ol>
+    </section>
+    <p class="note">Demonstration only: values are randomly generated, not collected from real sensors.</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
